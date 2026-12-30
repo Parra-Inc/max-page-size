@@ -104,3 +104,7 @@ See [`marketing/channels.md`](marketing/channels.md) §4 for the rationale.
 - [PUBLISHING_GUIDE.md](PUBLISHING_GUIDE.md) — Chrome Web Store submission steps.
 - [marketing/](marketing/) — Strategy, positioning, channels, store-listing optimization.
 - [README.md](README.md) — Public-facing intro.
+
+## OS compatibility
+
+The oldest OS versions, and the reason for each, are in [docs/compatibility.md](docs/compatibility.md). If you change a minimum, change that page in the same commit. "A newer API is nicer" is not a reason to raise one.
